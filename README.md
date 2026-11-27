@@ -1,5 +1,9 @@
 # Feishu API Workflow
 
+> This workflow is now maintained in the unified private repository
+> `lizhenda1024/agent-workflows`. This standalone repository remains available
+> for compatibility with existing installations.
+
 A Codex skill for creating, reading, appending to, and replacing Feishu documents through the official API, and for sending and verifying Feishu bot messages.
 
 ## Install
@@ -37,4 +41,3 @@ security add-generic-password \
 Never commit App Secrets, OAuth tokens, bot tokens, or exported Keychain data.
 
 The bundled script currently requires macOS because it uses the `security` command. Linux installations need an equivalent secure credential-provider implementation before API operations can run.
-
