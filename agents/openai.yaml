@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书 API 文档与消息"
+  short_description: "通过官方 API 创建编辑飞书文档并用机器人发送消息"
+  default_prompt: "Use $feishu-api-workflow to create or update a Feishu document and send the result through the Feishu bot API."
